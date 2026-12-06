@@ -1,0 +1,44 @@
+body { 
+    margin: 0; 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f4f4; 
+    color: #222222;
+    outline: 3px solid #ffbf47;
+} 
+ 
+header, 
+footer { 
+    padding: 16px; 
+    background-color: #17365d; 
+    color: white; 
+    outline: 3px solid #ffbf47; 
+} 
+ 
+.account-section { 
+    padding: 20px;
+} 
+ 
+.account-panel { 
+    max-width: 500px; 
+    margin: auto; 
+    padding: 20px; 
+    background-color: white;
+    border: 2px solid #65758b; 
+    border-radius: 6px;
+} 
+ 
+.form-group { 
+    margin-top: 20px;
+    margin-bottom: 16px; 
+} 
+ 
+label { 
+    display: block; 
+    margin-bottom: 10px; 
+    font-weight: bold; 
+} 
+ 
+input { 
+    width: 95%; 
+    padding: 10px; 
+} 

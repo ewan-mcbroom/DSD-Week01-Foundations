@@ -1,0 +1,37 @@
+/* Week 01 starter: keep the CSS readable and explain your changes. */
+:root {
+  --ink: #1f2933;
+  --navy: #17365d;
+  --teal: #176b87;
+  --pale: #eaf4f7;
+  --focus: #f4b942;
+  --error: #b42318;
+  --line: #c9d6df;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 1rem/1.55 Arial, sans-serif; }
+a { color: #0b5a74; }
+.skip-link { position: absolute; left: -9999px; top: 0; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 10; background: #fff; padding: .75rem; }
+.site-header { display: flex; justify-content: space-between; gap: 1.5rem; align-items: center; padding: 1rem 1.5rem; background: var(--navy); color: #fff; }
+.site-header a { color: #fff; }
+.brand { font-size: 1.25rem; font-weight: 700; }
+.site-header nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+.page-shell { width: min(100% - 2rem, 48rem); margin-inline: auto; padding-block: 2rem 3rem; }
+.learning-note { padding: .75rem 1rem; background: #fff5e6; border-radius: .4rem; }
+.panel { margin-top: 1.5rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: .6rem; }
+form, .field { display: grid; gap: .55rem; }
+form { gap: 1.25rem; }
+label, legend { font-weight: 700; }
+.hint { margin: 0; color: #52606d; }
+input, select { width: 100%; max-width: 34rem; padding: .7rem; border: 2px solid #52606d; border-radius: .3rem; font: inherit; }
+.actions { display: flex; align-items: center; gap: 1rem; }
+button { border: 0; border-radius: .3rem; padding: .75rem 1rem; background: var(--teal); color: #fff; font: inherit; font-weight: 700; }
+.error-summary { padding: 1rem; border: 3px solid var(--error); background: #fff6f5; }
+:focus-visible { outline: 4px solid var(--focus); outline-offset: 3px; }
+@media (max-width: 600px) {
+  .site-header, .actions { align-items: stretch; flex-direction: column; }
+  .site-header nav { flex-direction: column; }
+  .actions > * { width: 100%; text-align: center; }
+  .panel { padding: 1rem; }
+}
